@@ -20033,6 +20033,7 @@ reference	path
 2011 VT 33	decisions/vermont-supreme-court/2011/189-Vt-426.md
 2011 VT 34	decisions/vermont-supreme-court/2011/189-Vt-626.md
 2011 VT 35	decisions/vermont-supreme-court/2011/189-Vt-630--cap-3700806.md
+2011 VT 35	decisions/vermont-supreme-court/2011/2011-VT-35.md
 2011 VT 36	decisions/vermont-supreme-court/2011/189-Vt-632.md
 2011 VT 37	decisions/vermont-supreme-court/2011/189-Vt-442.md
 2011 VT 38	decisions/vermont-supreme-court/2011/190-Vt-19.md
@@ -20150,6 +20151,7 @@ reference	path
 2011-017	decisions/vermont-supreme-court/2012/2011-017--cl-3132169.md
 2011-089	decisions/vermont-supreme-court/2012/2011-089--cl-3132151.md
 2011-091	decisions/vermont-supreme-court/2011/2011-091--cl-3132182.md
+2011-127, APRIL TERM, 2011	decisions/vermont-supreme-court/2011/2011-VT-35.md
 2011-141	decisions/vermont-supreme-court/2012/2011-141--cl-3132162.md
 2011-142	decisions/vermont-supreme-court/2011/2011-142--cl-3132179.md
 2011-143	decisions/vermont-supreme-court/2012/2011-143--cl-3132150.md
@@ -20759,6 +20761,7 @@ reference	path
 2015-120	decisions/vermont-supreme-court/2015/2015-120--cl-3164129.md
 2015-153	decisions/vermont-supreme-court/2016/2015-153--cl-3177084.md
 2015-177	decisions/vermont-supreme-court/2016/2015-177--cl-3177085.md
+2015-180,15-231	decisions/vermont-supreme-court/2016/2015-180-15-231--cl-3177086.md
 2015-188	decisions/vermont-supreme-court/2016/2015-188--cl-3177083.md
 2015-191	decisions/vermont-supreme-court/2015/2015-191--cl-3164130.md
 2015-196	decisions/vermont-supreme-court/2015/2015-196--cl-3164081.md
@@ -21041,6 +21044,8 @@ reference	path
 2017-441	decisions/vermont-supreme-court/2018/2017-441--ls-126b953d28f0.md
 2017-445	decisions/vermont-supreme-court/2018/2017-445--ls-607f53c1b35a.md
 2017-448	decisions/vermont-supreme-court/2018/2017-448--ls-90dff5457a2e.md
+2018 VT 135	decisions/vermont-supreme-court/2018/2018-VT-135.md
+2018 VT 22	decisions/vermont-supreme-court/2018/2018-VT-22.md
 2018 VT 24	decisions/vermont-supreme-court/2018/2018-VT-24.md
 2018 VT 67	decisions/vermont-supreme-court/2018/2018-VT-67.md
 2018 VT 95	decisions/vermont-supreme-court/2019/2018-VT-95.md
@@ -21055,6 +21060,7 @@ reference	path
 2018-037	decisions/vermont-supreme-court/2018/2018-037--ls-d5155a506f5e.md
 2018-038	decisions/vermont-supreme-court/2018/2018-038--ls-951d7175cfca.md
 2018-039	decisions/vermont-supreme-court/2019/2018-039--ls-9c3fc06277a7.md
+2018-044	decisions/vermont-supreme-court/2018/2018-VT-22.md
 2018-046	decisions/vermont-supreme-court/2018/2018-046--ls-51824f42eb05.md
 2018-049	decisions/vermont-supreme-court/2019/2018-049--ls-b68217d8c571.md
 2018-053	decisions/vermont-supreme-court/2019/2018-053--ls-f281cfcdde50.md
@@ -21063,6 +21069,7 @@ reference	path
 2018-064	decisions/vermont-supreme-court/2018/2018-064--ls-eaa21da2a569.md
 2018-069	decisions/vermont-supreme-court/2019/2018-069--ls-fca5d92f47d0.md
 2018-073	decisions/vermont-supreme-court/2018/2018-073--ls-23606777cc65.md
+2018-075	decisions/vermont-supreme-court/2018/2018-VT-135.md
 2018-077	decisions/vermont-supreme-court/2018/2018-077--ls-5ff6f58dcc87.md
 2018-078	decisions/vermont-supreme-court/2018/2018-078--ls-d816bb1ea590.md
 2018-081	decisions/vermont-supreme-court/2018/2018-081--ls-4e0f326d570e.md
@@ -69067,6 +69074,7 @@ cl-2335772	decisions/vermont-supreme-court/2008/184-Vt-643--cl-2335772.md
 cl-2422630	decisions/vermont-supreme-court/2011/16-A-3d-633--cl-2422630.md
 cl-2422791	decisions/vermont-supreme-court/2011/16-A-3d-634--cl-2422791.md
 cl-2422819	decisions/vermont-supreme-court/2011/16-A-3d-633--cl-2422819.md
+cl-2423861	decisions/vermont-supreme-court/2011/2011-VT-35.md
 cl-2424104	decisions/vermont-supreme-court/2011/16-A-3d-633--cl-2424104.md
 cl-2442257	decisions/vermont-supreme-court/2010/188-Vt-647--cl-2442257.md
 cl-2442800	decisions/vermont-supreme-court/2010/188-Vt-647--cl-2442800.md
@@ -69215,6 +69223,7 @@ cl-3166308	decisions/vermont-supreme-court/2015/2015-305--cl-3166308.md
 cl-3177083	decisions/vermont-supreme-court/2016/2015-188--cl-3177083.md
 cl-3177084	decisions/vermont-supreme-court/2016/2015-153--cl-3177084.md
 cl-3177085	decisions/vermont-supreme-court/2016/2015-177--cl-3177085.md
+cl-3177086	decisions/vermont-supreme-court/2016/2015-180-15-231--cl-3177086.md
 cl-3177087	decisions/vermont-supreme-court/2016/2014-425--cl-3177087.md
 cl-3177088	decisions/vermont-supreme-court/2016/2015-016--cl-3177088.md
 cl-4238984	decisions/vermont-supreme-court/2016/2016-026--cl-4238984.md
@@ -69242,8 +69251,10 @@ cl-4318376	decisions/vermont-supreme-court/2016/2016-217--cl-4318376.md
 cl-4318377	decisions/vermont-supreme-court/2016/2015-475--cl-4318377.md
 cl-4318378	decisions/vermont-supreme-court/2016/2016-066--cl-4318378.md
 cl-4318379	decisions/vermont-supreme-court/2016/2016-128--cl-4318379.md
+cl-4489355	decisions/vermont-supreme-court/2018/2018-VT-22.md
 cl-4492106	decisions/vermont-supreme-court/2018/2018-VT-24.md
 cl-4515025	decisions/vermont-supreme-court/2018/2018-VT-67.md
+cl-4576054	decisions/vermont-supreme-court/2018/2018-VT-135.md
 cl-4605055	decisions/vermont-supreme-court/2019/2019-VT-24.md
 cl-4623127	decisions/vermont-supreme-court/2019/2019-VT-37.md
 cl-4623129	decisions/vermont-supreme-court/2019/2019-VT-35.md
